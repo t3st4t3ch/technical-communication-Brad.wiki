@@ -13,3 +13,9 @@ Project Description
 
 [bradleywillett@mail.com](mailto:bradleywillett@mail.com)
 ![Taylor Swift Graduation](https://github.com/t3st4t3ch/technical-communication-Brad/blob/main/rc2an1v_taylor-swift_625x300_19_May_22.webp)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
