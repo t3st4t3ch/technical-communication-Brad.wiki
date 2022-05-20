@@ -1,5 +1,6 @@
 #Table of Contents
-1. [welcome to the technical communication](https://github.com/t3st4t3ch/technical-communication-Brad/wiki/Bradley's-Technical-Communication-Page#welcome-to-the-technical-communication-brad-wiki)
+1. [My Topic Title](welcome-to-the-technical-communication-brad-wiki)
+2. [My topic Sub-title](Sub-title)
 
 
 # Welcome to the technical-communication-Brad wiki!
