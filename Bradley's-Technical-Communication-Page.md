@@ -22,6 +22,7 @@ Project Description
       </a>
 </div>
 
+### YouTube Video of Taylor's Graduation Speech
 <div align="left">
       <a href="https://youtu.be/0bkDDJNOlJQ">
          <img src="https://img.youtube.com/vi/0bkDDJNOlJQ/0.jpg" style="width:100%;">
