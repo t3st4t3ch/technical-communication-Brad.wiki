@@ -5,3 +5,5 @@ Project Description
 |column 1|column 2|column 3|column 4|
 ---|---|---|---
 |This goes under 1|this goes under 2|this goes under 3|this goes under 4|
+
+![Taylor Swift Graduation](https://github.com/t3st4t3ch/technical-communication-Brad/blob/main/rc2an1v_taylor-swift_625x300_19_May_22.webp)
