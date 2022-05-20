@@ -1,6 +1,6 @@
 #Table of Contents
-1. [My Topic Title](welcome-to-the-technical-communication-brad-wiki)
-2. [My topic Sub-title](Sub-title)
+1. [My Topic Title](#Welcome-to-the-technical-communication-brad-wiki)
+2. [My topic Sub-title](#Sub-title)
 
 
 # Welcome to the technical-communication-Brad wiki!
